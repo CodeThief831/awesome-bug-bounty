@@ -16,6 +16,12 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 - [Awsome list of bugbounty cheatsheets](https://github.com/EdOverflow/bugbounty-cheatsheet)
 - [Getting Started - Bug Bounty Hunter Methodology](https://www.bugcrowd.com/blog/getting-started-bug-bounty-hunter-methodology)
 
+### Blogs on Bug Bounty - Medium
+- [InfoSec Writeups](https://infosecwriteups.com/)
+- [Legion Hunters](https://medium.com/legionhunters)
+- [Meet Cyber](https://meetcyber.net/)
+- [OSINT Team](https://osintteam.blog/)
+
 ### Write Ups & Authors
 - [sakurity.com/blog](http://sakurity.com/blog)  -  by [Egor Homakov](https://twitter.com/homakov)
 - [respectxss.blogspot.in](http://respectxss.blogspot.in/)  -  by [Ashar Javed](https://twitter.com/soaj1664ashar)
